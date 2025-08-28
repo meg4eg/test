@@ -1,0 +1,41 @@
+.custom-icons-tilegrid-block {
+  height: 40px;
+  width: auto;
+  position: absolute;
+  padding-top: 4px;
+  left: 35px;
+  top: 0;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+
+  .custom-icon {
+    width: 25px;
+    height: 25px;
+    background-size: contain;
+  }
+}
+#menu-popup-popupMenuAdd .menu-popup-item-submenu{
+  display: none;
+}
+.custom-icons-grid-block {
+  position: absolute;
+  height: 16px;
+  width: auto;
+
+  .custom-icon {
+    height: 16px;
+    width: 16px;
+    background-size: contain;
+  }
+
+}
+
+.green-check {
+  background: url("data:image/svg+xml;charset=utf-8,%3Csvg viewBox='0 -65 424.032 424' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M146.66 293.367c-4.094 0-8.191-1.558-11.305-4.695L4.688 158.004c-6.25-6.25-6.25-16.383 0-22.633s16.382-6.25 22.636 0l119.36 119.36L396.71 4.702c6.25-6.25 16.383-6.25 22.633 0s6.25 16.387 0 22.637L158.012 288.672a16.05 16.05 0 01-11.352 4.695zm0 0' fill='%234ed075'/%3E%3C/svg%3E");
+}
+
+.double-green-check {
+  background: url("data:image/svg+xml;charset=utf-8,%3Csvg viewBox='0 0 1500 1500' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M535.7 840.4l526.1-526.1 86.2 86.1-526.1 526.1M449.5 926.5l-86.8 86.9L92.2 742.8 6 829l356.7 356.7 173-173' fill='%238bd66b'/%3E%3Cpath d='M708.7 1185.7L352 829l86.2-86.2 270.5 270.6 699.1-699.1 86.2 86.2z' fill='%238bd66b'/%3E%3C/svg%3E");
+}
+

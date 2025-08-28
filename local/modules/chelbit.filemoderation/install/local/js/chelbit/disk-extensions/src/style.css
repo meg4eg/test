@@ -1,0 +1,39 @@
+.custom-icons-tilegrid-block {
+  height: 40px;
+  width: auto;
+  position: absolute;
+  padding-top: 4px;
+  left: 35px;
+  top: 0;
+  display: flex;
+
+  .custom-icon {
+    width: 25px;
+    height: 25px;
+    background-size: contain;
+  }
+}
+#menu-popup-popupMenuAdd .menu-popup-item-submenu{
+  display: none;
+}
+.custom-icons-grid-block {
+  position: absolute;
+  height: 16px;
+  width: auto;
+
+  .custom-icon {
+    height: 16px;
+    width: 16px;
+    background-size: contain;
+  }
+
+}
+
+.green-check {
+  background: url('data:image/svg+xml,<svg viewBox="0 -65 424.032 424" xmlns="http://www.w3.org/2000/svg"><path d="m146.660156 293.367188c-4.09375 0-8.191406-1.558594-11.304687-4.695313l-130.667969-130.667969c-6.25-6.25-6.25-16.382812 0-22.632812s16.382812-6.25 22.636719 0l119.359375 119.359375 250.027344-250.027344c6.25-6.25 16.382812-6.25 22.632812 0s6.25 16.386719 0 22.636719l-261.332031 261.332031c-3.160157 3.136719-7.253907 4.695313-11.351563 4.695313zm0 0" fill="#000000" style="fill: rgb(78, 208, 117);"></path></svg>');
+}
+
+.double-green-check {
+  background: url('data:image/svg+xml,<svg id="Layer_1" enable-background="new 0 0 1500 1500" viewBox="0 0 1500 1500" xmlns="http://www.w3.org/2000/svg"><g><g><path d="m535.7 840.4 526.1-526.1 86.2 86.1-526.1 526.1" fill="#8bd66b"/></g><g><path d="m449.5 926.5-86.8 86.9-270.5-270.6-86.2 86.2 356.7 356.7 173-173" fill="#8bd66b"/></g><g><path d="m708.7 1185.7-356.7-356.7 86.2-86.2 270.5 270.6 699.1-699.1 86.2 86.2z" fill="#8bd66b"/></g></g></svg>');
+}
+
